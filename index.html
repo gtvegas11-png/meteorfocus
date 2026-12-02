@@ -2410,7 +2410,7 @@ async function refreshAlaskaRenewables() {
     if (result.status !== "ok") throw new Error("Invalid EIA response");
 
     const renewable = result.data.find(
-      row => row.fueltypeid === "REN"
+      row => row.fueltypeid === "AOR"
     );
 
     if (!renewable || renewable.generation == null) {
